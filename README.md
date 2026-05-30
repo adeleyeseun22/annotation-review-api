@@ -1,3 +1,5 @@
+![Python CI](https://github.com/adeleyeseun22/annotation-review-api/actions/workflows/ci.yml/badge.svg)
+
 # Annotation Review API
 
 A production-style FastAPI backend for managing AI annotation tasks, annotation submissions, reviewer decisions, and annotator quality scoring.
